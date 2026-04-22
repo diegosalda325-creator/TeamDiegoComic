@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Angel Fire';
+    src: url('ANGEL FIRE.ttf') format('truetype');
+    font-weight: 5px;
+    font-style: normal;
+}
+
+header {
+    display: flex;
+    width: 100vw;
+    height: 20vh;
+    background-color: rgb(54, 16, 216);
+}
+
+.Logo_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 100%;
+    background-color: rgb(54, 16, 216);
+    }
+
+.Logo {
+    width: 30%;
+}
+
+
+h1 {
+  color: rgb(255, 255, 255);
+  font-family: 'Angel Fire', sans-serif;
+  font-size: 70px;
+}
+
+body {
+    background-color: rgb(120, 120, 159);
+}
+
+.controles {
+    display: flex;
+    justify-content: space-between; /* Esto empuja los botones a los extremos */
+    width: 80%; /* O el ancho de tu imagen */
+    margin: 20px auto;
+}
+
+#imagen-comic {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    border: 2px solid #000; /* Para que se vea como el cuadro rojo */
+}
+
+button {
+    background-color: #2b4c9b; /* El azul de tu esquema */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#imagen-comic {
+    /* 1. Define un ancho máximo para que no se salga de la pantalla */
+    width: 100%; 
+    
+    /* 2. Establece un límite físico (ejemplo: 800px) para que no se vea gigante en monitores grandes */
+    max-width: 800px; 
+    
+    /* 3. ¡IMPORTANTE! Mantiene la proporción para que el León no se vea estirado o aplastado */
+    height: auto; 
+    
+    /* 4. Lo centra horizontalmente */
+    display: block;
+    margin: 0 auto;
+    
+    /* 5. Un toque estético opcional */
+    border: 3px solid #000;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
